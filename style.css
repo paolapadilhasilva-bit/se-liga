@@ -1,0 +1,35 @@
+/* Fundo da página */
+body {
+    background-color: #111cb1;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilização da caixa do cartão */
+.cartao {
+    background-color: #1dcc34;
+    width: 280px;
+    
+    /* 1. MARGIN: Afasta o cartão do topo e centraliza na tela */
+    margin: 60px auto;
+    
+    /* 2. PADDING: Espaço interno para o texto não encostar na borda */
+    padding: 20px;
+    
+    /* 3. BORDER: Moldura com espessura (3px), estilo (solid) e cor (#2b580c) */
+    border: 3px solid #1ec7d3;
+    
+    /* Arredondamento da borda */
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Estilo do botão */
+button {
+    padding: 8px 16px;
+    border: 2px solid #d4d10d;
+    background-color: #da1042;
+    color: rgb(21, 206, 36);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
